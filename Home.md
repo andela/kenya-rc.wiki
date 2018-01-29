@@ -11,7 +11,7 @@ Branches being created should have the following format:
 ```
 ### Example
 
-chore/111504508/integrate-travis
+chore/151006508/install-eslint
 
 The story type indicates the context of the branch and should be written in full and with lowercase letters:
 
@@ -20,7 +20,7 @@ The story type indicates the context of the branch and should be written in full
  * bug
  * release
 
-The story description is a summary about the purpose of the branch.It is delimited with hyphen (-). For example, travis-ci-setup
+The story description is a summary of the purpose of the branch.It is delimited with a hyphen (-). For example, travis-ci-setup
 
 ## Commit Message Convention
 
@@ -31,7 +31,7 @@ The story description is a summary about the purpose of the branch.It is delimit
 
 ```
 
-Any line cannot be longer than a 100 characters, meaning be concise.
+Any line cannot be longer than 100 characters, meaning it should be concise.
 
 **Subject line** ```<type>``` should be:
 
@@ -47,7 +47,7 @@ Any line cannot be longer than a 100 characters, meaning be concise.
 ```<scope>``` should be something specific to the commit change. For example:
 
 costume
- * flight
+ * landing-page
  * fighting-style
  * fan-base
  * logo and so on.
@@ -61,12 +61,12 @@ costume
 **Message body (optional)** If a body is to be written, it should:
 
  * written in present tense.
- * include reason for change and difference in the previous behaviour
+ * include reason for change and difference in the previous behavior
 
-**Message Footer** This should be used for referencing the issues using the following keywords: Start, Delivers, Fixes and Finishes. It should be written as:
+**Message Footer** This should be used for referencing the issues using the following keywords: Start, Delivers, Fixes, and Finishes. It should be written as:
 
 ```
-Start #345
+Start #34545654
 ```
 
 or in a case of multiple issues:
