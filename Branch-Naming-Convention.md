@@ -16,4 +16,4 @@ The story type indicates the context of the branch and should be written in full
  * bug
  * release
 
-The story description is a summary about the purpose of the branch.It is delimited with a hyphen (-). For example, travis-ci-setup
+The story description is a summary about the purpose of the branch. It is delimited with a hyphen (-). For example, travis-ci-setup
